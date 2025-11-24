@@ -1,0 +1,14 @@
+project/frontend/node_modules/
+project/frontend/dist/
+.venv/
+*.log
+.DS_Store
+Thumbs.db
+project/models/
+project/reports/*.joblib
+project/reports/*.pkl
+project/reports/*.parquet
+project/reports/*.feather
+project/reports/*.npy
+project/reports/*.npz
+.env
